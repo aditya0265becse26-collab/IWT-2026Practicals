@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1{
+            height:100px;
+            width:100px ;
+            background-color: red;
+            border:5px solid green;
+            padding:10px;
+            margin:50px;
+        }  
+          .div2{ 
+            height:100px;
+            width:100px ;
+            background-color: blue;
+            border:5px solid green;
+            padding:10px;
+            margin:10px 100px 10px 100px;
+
+            <!-- max-width:fit-content; will make the div2 width according to content inside it. -->
+            <!-- max-width:max-content; will make the div2 width according to content inside it. -->
+            max-width:min-content;<!-- max-width:min-content; will make the div2 width according to content inside it. -->
+        }  
+        
+        <!-- margin:top right bottom left--> 
+             <!-- margin:top right/left bottom-->
+
+    </style>
+
+</head>
+
+<body>
+    <div class="div1">
+       div1
+    </div >
+    <div class="div2">
+       div2
+    </div >
+
+</body>
+</html>

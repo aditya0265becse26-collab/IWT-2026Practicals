@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a:hover{color:red} <!-- Change color to red on hover--------  TAG:HOVER{COLOR:RED}-->
+        a:link{color:yellow} <!-- Change color to yellow on link--------  TAG:LINK{COLOR:YELLOW} IT IS FOR UNVISTED LINK-->
+        a:visited{color:green} <!-- Change color to green on visited--------  TAG:VISITED{COLOR:GREEN}-->
+        a:active{color:green} <!-- Change color to green on active--------  TAG:ACTIVE{COLOR:GREEN}-->
+        a:focus{outline:dashed;background-color:lightgray} <!-- Change color to lightgray on focus--------  TAG:FOCUS{OUTLINE:DASHED;BACKGROUND-COLOR:LIGHTGRAY}-->
+        input:visited{color:blue} <!-- Change color to blue on visited--------  TAG:VISITED{COLOR:BLUE}-->
+        
+
+        .container p + ul li{color:red}
+         ul li ul li{color:blue}
+         .container .special{font-weight:bold;color:blue}
+
+        /* body{background-image:url("RONALDO SIUU.jpg"); */
+         
+        }
+         <!--   *p {background-color: blue; opacity:"0.4"};
+            OPACITY IS USED FOR COLOR SHADING 
+            p:: after{content:"IWT"};  AFTER IS USED FOR ADDING CONTENT AFTER THE ELEMENT
+             p:: before{content:"IWT"};  BEFORE IS USED FOR ADDING CONTENT BEFORE THE ELEMENT
+            p:: first-letter{color:red}  FIRST LETTER OF THE ELEMENT WILL BE RED 
+
+            OR background-color:rgba{255,0,0,0.4} a-- alpha -transparency value== opacity if a=0 color= white rgb ka kuch matlab nhi rha-->
+            <!-- : pseudo classes :: pseudo elements-->
+      
+   </style> 
+</head>
+<body>
+    <a href="https://www.chitkara.edu.in" target="_blank">Chitkara University</a> <br> <br> 
+    <input type="submit" name="button" value="button">
+      <div class="container">
+    <h1>title</h1>
+    <p> para1</p>
+    <p> para2</p>
+
+    <ul>
+        <li> list them1</li>
+        <li> list them2</li>
+
+    </ul>
+    </div>
+
+      <!-- 2ND EXAMPLE-->
+
+      <ul>
+        <li> item1</li>
+        <li> item2</li>
+         <li>
+            item3
+            <ul>
+                <li>subitem1</li>
+                 <li>subitem2</li>
+            </ul>
+            </li>
+            </ul> <br>
+    
+            <!-- 3RD-->
+             
+           <div class="container">
+                <h1> title</h1>
+                <P> para 1</P>
+                <p class="special">para2</p>
+             </div><BR><BR>
+
+
+</body>
+</html>

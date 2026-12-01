@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .a{
+        background-color: aqua;
+        border: 2px solid red;
+        width:200px;
+        height:100px;
+        position: fixed;      <!-- in static sab kuch normal jaise hota hai humesha (by default ) koi farak nhi padta left,right,top,bottom se  -->
+           right:0px ;         
+            bottom: 0px;
+   
+        } 
+         .b{ background-color: aqua;
+        border: 2px solid red;
+        width:200px;
+        height:100px;
+
+      } .box{
+        width:150px;
+        height:100px;
+        position:absolute; padding:10px;
+      } .box1{ left:40px;top:60px;z-index: index 1 ;
+        background-color: blue;
+      } .box2{
+        background-color: pink;left:100px;top:100px;z-index:3;
+      } .box3{
+       background-color: lightgreen; left:160px;top:140px;z-index:2;
+      } h1{
+        position: sticky; <!-- jab ham scroll down karenge tab bhi wo hame dikhega "sticky!!!!" -->
+        top:100px;
+      }
+
+
+    </style>
+</head>
+<body>
+    <div class="a">1</div>
+    <div class="b">2</div>
+
+<div class="box box1">box 1: z-index:1;</div>
+<div class="box box2">box 2: z-index:3;</div>
+<div class="box box3">box 3: z-index:2;</div>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, quo autem blanditiis minus veritatis iure iste necessitatibus, reiciendis dolore vel consequatur atque. Culpa suscipit, aperiam ratione dicta consequuntur tempora quo.</p>
+<h1>this is sticky txt</h1>
+<p>Lorem 
+    i
+    p
+    s
+    u
+    m
+     
+    do
+    
+    l
+    o
+    r sit amet c
+    o
+    n
+    s
+    e
+    c
+    t
+    e
+    t
+    u
+    r
+     a
+     i
+     p
+     i
+     s
+     i
+     c
+     i
+     n
+     g
+      
+     e
+     l
+     i
+     t
+     .
+      Maxi
+      m
+      e
+       
+      d
+      i
+      s
+      t
+      i
+      n
+      c
+      t
+      
+      i
+      o
+       
+      a
+      t
+       
+      v
+      e
+      
+      
+</body>
+</html>

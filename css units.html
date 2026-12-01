@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=100%, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+     p{font-size: 2em} <!-- 1em=16px, 2em=32px, 3em=48px, 4em=64px, 5em=80px, 6em=96px, 7em=112px, 8em=128px, 9em=144px, 10em=160px-->
+      #id2{
+        font-size:4em;
+        height:200px;
+        width:200px;
+        background-color:red;
+         border-radius: 50%;
+        }
+        <!-- 4*2em=128px     border radius= 200*200 it should make a red circle-->
+      <!-- by default body = rem where body font size is 16px-->
+      <!-- vh=viewport height, vw=viewport width ex p{font-size:5vh; font-size:5vw screen ki height badayi to uska size bhi badega aur aur in vh width badhane se font-size badhega}-->
+ 
+    </style>
+</head>
+<body>
+    <div>
+        div box1
+        <p> para 1
+            <div id="id2">div box 2 with id2</div>
+        </p>
+    </div>
+</body>
+</html>

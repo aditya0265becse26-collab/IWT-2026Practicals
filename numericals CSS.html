@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     .a{ 
+        background-color: red; 
+        border: 2px solid green;
+        max-width: 1000px; <!-- max-height: iska  matlab iska viewport max itna hi change ho skta hai;-->
+        height: 200px;
+        padding:10px;
+        margin-bottom: 30px ;
+
+
+        overflow: auto ;
+        visibility: hidden
+        <!-- box-sizing: border-box; --> <!-- in numericals we dont calclulate  border and padding -->
+     } .b{ 
+        background-color: red;
+        border: 2px solid green;
+        height: 100px;
+        width: 200px;
+        padding: 10px;
+            margin-top: 120px;                                           <!-- margin: auto se centre mei aa sakta hai automatically -->
+        box-sizing: content-box; <!-- we do -->
+     } img{
+        height: 100px;
+        width:200px;
+        float:left;
+     } p {    
+        
+        clear:left;
+     } 
+
+    </style>
+</head>
+<body>
+    <div class="a">
+        <h1>border box</h1>
+        box1 Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quisquam amet consequuntur necessitatibus quasi quos beatae sint animi et, blanditiis vel eius earum iste rerum delectus dolor nulla ullam tempora corporis.
+    </div>
+    <div class="b">
+        <h1> content box</h1>
+        box 2
+    </div>
+
+     <img src="RONALDO SIUU.jpg" alt="ronaldo">  
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro officiis optio, fugiat quibusdam molestias earum aliquid ratione corrupti quia voluptates atque illo tempore ea iusto accusamus quos tempora alias commodi.</p>
+</body>
+</html>

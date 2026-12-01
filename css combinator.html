@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+       div p{color:brown} <!-- DESENCEDENT SELECTOR THING WILL HAPPEN FROM P1 TO P5-->
+       DIV >P{color:green} <!-- CHILD SELECTOR THING WILL HAPPEN FROM P1,P2,P3,P5-->
+       DIV +P{color:blue} <!-- ADJACENT SIBLING SELECTOR THING WILL HAPPEN only P6-->
+       DIV ~P{color:red} <!-- GENERAL SIBLING SELECTOR THING WILL HAPPEN to P6,P7-->   
+
+     </style> 
+
+
+
+</head>
+<body>
+   <div>
+    <p> para 1</p>
+    <p> para 2</p>
+    <p> para 3</p>
+
+    <section>
+
+     <P> para 4</P> 
+    
+    </section>
+
+     <P> para 5</P>
+
+    
+    </div>
+    <P> para 6</P>
+    <p> para 7</p>
+
+
+
+
+
+   
+</body>
+</html>
